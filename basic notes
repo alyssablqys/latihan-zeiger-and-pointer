@@ -13,3 +13,24 @@ int main()
 	cout << *ptr << endl;   // 45
 	cout << &ptr << endl;   // Address of ptr itself
 }
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int a = 10;
+    int b = 20;
+
+    int* ptr1 = &a;//ptr1 tunjuk a
+    int* ptr2 = &b;//ptr2 tunjuk b
+
+    *ptr1 = 50;//a=ptr1=50
+    ptr1 = ptr2;//both pointers now  point to b
+    *ptr1 = 100;//ptr1=ptr2=b=100
+
+    cout << a << endl;//50
+    cout << b << endl;//100
+    cout << *ptr1 << endl;//100
+    cout << *ptr2 << endl;//100
+}
