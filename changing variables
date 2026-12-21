@@ -1,0 +1,19 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+	int a = 10;
+	int b = 20;
+	int c = 30;
+
+	int* ptr = &a;//pointer points to a
+	ptr = &b;//ptr now points to b
+	*ptr = 200;//b becomes 200
+	ptr = &c;//pointer now points to c
+	*ptr = 300;//c becomes 300
+
+	cout << a << endl;
+	cout << b << endl;
+	cout << c << endl;
+}
