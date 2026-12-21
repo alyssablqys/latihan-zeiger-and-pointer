@@ -1,0 +1,15 @@
+#include <iostream>
+using namespace std;
+
+double verdopplen(int* ptr)
+{
+	return *ptr= *ptr * 2;
+}
+
+int main()
+{
+	int zahl = 15;
+	int result;
+	result =verdopplen(&zahl);
+	cout << result;
+}
