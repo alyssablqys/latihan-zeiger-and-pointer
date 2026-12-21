@@ -1,0 +1,15 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+	int zahl = 20;
+	int* ptr = &zahl;
+	*ptr = 45;
+
+	cout << zahl << endl;   // 45
+	cout << &zahl << endl;  // Address of zahl
+	cout << ptr << endl;    // Address of zahl
+	cout << *ptr << endl;   // 45
+	cout << &ptr << endl;   // Address of ptr itself
+}
