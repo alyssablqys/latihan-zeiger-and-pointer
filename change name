@@ -1,0 +1,38 @@
+#include <iostream>
+using namespace std;
+
+void changename(string* name)
+{
+	cout << "updated name: " << name[0] << " (Student)";
+}
+
+int main()
+{
+	string name[1];
+	cout << "Bitte geben Sie Ihren Namen ein: ";
+	cin >> name[0];
+
+	changename(&name[0]);
+}
+
+besser=
+
+#include <iostream>
+using namespace std;
+
+void changename(string* name)
+{
+    *name += " (Student)";
+}
+
+int main()
+{
+    string name;
+
+    cout << "Bitte geben Sie Ihren Namen ein: ";
+    cin >> name;
+
+    changename(&name);
+
+    cout << "Updated name: " << name;
+}
