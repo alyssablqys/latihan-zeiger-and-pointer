@@ -1,0 +1,35 @@
+#include <iostream>
+using namespace std;
+
+#define NUM 5
+
+int max(int* zahl,int size)
+{
+	int max = zahl[0] ;
+
+	for (int i = 0;i < NUM;i++)
+	{
+		if (max < zahl[i])
+		{
+			max = zahl[i];
+		}
+	}
+	return max;
+}
+
+int main()
+{
+	while (true)
+	{
+		int zahl[NUM];
+
+		for (int i = 0;i < NUM;i++)
+		{
+			cout << "Zahl " << i + 1 << ": ";
+			cin >> zahl[1];
+		}
+
+		int result = max(zahl, NUM);
+		cout << "Maximum: " << result;
+	}
+}
