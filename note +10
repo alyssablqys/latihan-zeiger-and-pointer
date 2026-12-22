@@ -1,0 +1,18 @@
+#include <iostream>
+using namespace std;
+
+
+void verbessernote(int* note)
+{
+	*note = *note + 10;
+}
+
+int main() 
+{
+	int note;
+	cout << "Note: ";
+	cin >> note;
+
+	verbessernote(&note);
+	cout << "neue Note: " << note;
+}
