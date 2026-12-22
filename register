@@ -1,0 +1,15 @@
+#include <iostream>
+using namespace std;
+
+
+void registerstudent(bool* status)
+{
+	*status = true;
+}
+
+int main() 
+{
+	bool registered = false;
+	registerstudent(&registered);
+	cout << registered;
+}
