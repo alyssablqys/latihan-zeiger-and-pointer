@@ -1,0 +1,31 @@
+#include <iostream>
+using namespace std;
+
+#define NUM 5
+
+void verdoppeln(int* zahl, int size)
+{
+	for (int i = 0;i < size;i++)
+	{
+		zahl[i]=zahl[i] * 2;
+	}
+}
+
+int main()
+{
+	int zahl[NUM];
+
+	for (int i = 0;i < NUM;i++)
+	{
+		cout << "Zahl " << i + 1 << ": ";
+		cin >> zahl[i];
+	}
+
+	verdoppeln(zahl, NUM);
+	cout << "verdoppelte Zahlen: " << endl;
+
+	for (int i = 0;i < NUM;i++)
+	{
+		cout << zahl[i] << endl;
+	}
+}
