@@ -1,0 +1,29 @@
+#include <iostream>
+using namespace std;
+
+#define NUM 5
+
+int summe(int* zahl,int size)
+{
+	int summe = 0;
+
+	for (int i = 0; i < NUM; i++)
+	{
+		summe = summe + zahl[i];
+	}
+	return summe;
+}
+
+int main()
+{
+	int zahl[NUM];
+
+	for (int i = 0;i < NUM;i++)
+	{
+		cout << "Zahl " << i + 1 << ": ";
+		cin >> zahl[i];
+	}
+
+	int result = summe(zahl, NUM);
+	cout << "Summe: " << result;
+}
