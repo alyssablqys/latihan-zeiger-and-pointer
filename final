@@ -1,0 +1,37 @@
+#include <iostream>
+using namespace std;
+
+void change(string* name, int* age, int size)
+{
+	name[0] = "sofia";
+
+	for (int i = 0;i < size;i++)
+	{
+		name[i] += "(Student)";
+	}
+	
+	for (int i = 0;i < size;i++)
+	{
+		age[i] = age[i] + 1;
+	}
+}
+
+int main()
+{
+	string namen[3] = { "sarah","alex","daniel" };
+	int alter[3] = { 19,20,18 };
+
+	for (int i = 0;i < 3;i++)
+	{
+		cout << namen[i] << ": " << alter[i] << endl;
+	}
+
+	cout << endl;
+	change(namen, alter,3);
+	cout << "new information" << endl;
+
+	for (int i = 0;i < 3;i++)
+	{
+		cout << namen[i] << ": " << alter[i] << endl;
+	}
+}
