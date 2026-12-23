@@ -1,0 +1,32 @@
+void change(int* zahl)
+{
+    *zahl = 100;
+}
+
+int main()
+{
+    int a = 10;
+    change(&a); //Because change() expects a pointer (int*). We must give it the address of a
+}
+
+void change(int* zahl)
+{
+    zahl[0] = 100; //sebab array array name automatically converts to a pointer to its first element when passed to a function.
+}
+
+int main()
+{
+    int zahlen[3] = {10, 20, 30};
+    change(zahlen);
+}
+
+void change(int* zahl) //This tells C++ that zahl is a pointer. It stores an address.
+{
+    *zahl = 100; //This means: Go to the address stored in zahl and change the value there to 100
+}
+
+void change(int* zahl)
+{
+    zahl[0] = 100; //Because zahl[0] and zahl[1] already access the values in the array.
+    zahl[1] = 200;
+}
